@@ -1,4 +1,4 @@
-const { Client, GatewayIntentBits } = require("discord.js");
+const { Client, GatewayIntentBits } = require("discord.js"); require("dotenv").config();
 
 const client = new Client({
   intents: [
@@ -122,4 +122,4 @@ client.on("messageCreate", async (message) => {
   message.channel.send(`✅ تم رفض ${target.user.tag} بنجاح.`);
 });
 
-client.login(process.env.DISCORD_TOKEN);
+client.login(process.env.TOKEN);
