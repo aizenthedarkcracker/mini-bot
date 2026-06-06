@@ -122,4 +122,4 @@ client.on("messageCreate", async (message) => {
   message.channel.send(`✅ تم رفض ${target.user.tag} بنجاح.`);
 });
 
-client.login("163dc6b9b808c8c77000d1d8b545b83fba2dfcc3a80a3c1d303897a28c2754a5");
+client.login(process.env.DISCORD_TOKEN);
